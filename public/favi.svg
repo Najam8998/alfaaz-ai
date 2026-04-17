@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Rounded square background -->
+  <rect x="4" y="4" width="92" height="92" rx="18" ry="18" fill="#dce8ec" stroke="#1a1a1a" stroke-width="4"/>
+
+  <!-- Musical note body -->
+  <!-- Left note head (purple) -->
+  <ellipse cx="32" cy="72" rx="12" ry="9" fill="#8e44ad" stroke="#1a1a1a" stroke-width="3"/>
+  <!-- Right note head (teal/cyan) -->
+  <ellipse cx="68" cy="66" rx="12" ry="9" fill="#5bc8c8" stroke="#1a1a1a" stroke-width="3"/>
+
+  <!-- Left stem -->
+  <line x1="43" y1="72" x2="43" y2="30" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"/>
+  <!-- Right stem -->
+  <line x1="79" y1="66" x2="79" y2="24" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Beam connecting the two notes (red/coral) -->
+  <path d="M43 30 Q61 20 79 24 L79 36 Q61 32 43 42 Z" fill="#e8555a" stroke="#1a1a1a" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>
